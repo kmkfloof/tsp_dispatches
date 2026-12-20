@@ -5,12 +5,13 @@ chief_of_staff = 'Utopia'
 mofa = 'Welly'
 mod = 'chumchumchupiru'
 moc = 'Ethan.FV'
+mom = 'Catfeine'
 moi = 'xshotss'
 owl_director = 'Eternal Raven'
 coa = 'Tin'
 hc_chief_justice = 'Griffindor'
 hc_justices = ['KrisKringle', 'Griffindor', 'Pronoun', 'Welly']
-crs = ['Anjo', 'ProfessorHenn', 'Pronoun']
+crs = ['Anjo', 'ProfessorHenn', 'Pronoun', 'Utopia', 'Welly']
 spcg = [
     "Amerion",
     'Aidenfieeld',
@@ -40,6 +41,9 @@ discord_handle = 'anjo0803'
 [people_info.'Belschaft']
 nation = 'Belschaft'
 discord_handle = 'belschaft'
+[people_info.'Catfeine']
+nation = 'Catfeine'
+discord_handle = 'chocoberriez'
 [people_info.'ConcreteSlab']
 nation = 'Concrete Slab'
 discord_handle = 'concrete.slab'
